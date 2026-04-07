@@ -1,2 +1,2 @@
-# Demo_Repository_2
-This repository is for the 2nd assignment in LMS
+# My Project
+This repository contains the source code for My Project, a simple application to demonstrate GIT usage
